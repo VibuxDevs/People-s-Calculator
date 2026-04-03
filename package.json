@@ -1,0 +1,43 @@
+{
+  "name": "peoples-calculator",
+  "productName": "People's Calculator",
+  "version": "1.0.0",
+  "description": "Soviet-themed desktop calculator",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:linux": "electron-builder --linux",
+    "dist:win": "electron-builder --win"
+  },
+  "build": {
+    "appId": "com.peoples.calculator",
+    "productName": "People's Calculator",
+    "files": [
+      "main.js",
+      "index.html",
+      "styles.css",
+      "script.js"
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^26.8.1"
+  }
+}

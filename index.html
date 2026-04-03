@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+  <title>People's Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-rays" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="poster">
+      <div class="poster__ribbon" aria-hidden="true">
+        <span class="poster__star">★</span>
+      </div>
+      <div class="poster__emblem" aria-hidden="true">
+        <svg class="emblem" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="46" fill="#c9a227" stroke="#1a0a0a" stroke-width="3" />
+          <path fill="#b31414" d="M50 14 L60 44 L92 44 L66 62 L76 92 L50 74 L24 92 L34 62 L8 44 L40 44 Z" />
+        </svg>
+      </div>
+      <p class="poster__cyrillic">НАРОДНЫЙ КАЛЬКУЛЯТОР</p>
+      <h1 class="poster__title">PEOPLE'S CALCULATOR</h1>
+      <p class="poster__motto">Five-year sums in four-year time.</p>
+      <div class="poster__bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <section class="machine" aria-label="Calculator">
+      <p class="machine__plate">STATE ARITHMETIC WORKS · MODEL НК-1</p>
+      <div class="display-wrap">
+        <label for="display" class="sr-only">Calculator display</label>
+        <input id="display" class="display" type="text" value="0" readonly spellcheck="false" />
+      </div>
+
+      <div class="keys" role="group" aria-label="Calculator keys">
+        <button type="button" data-action="clear" class="key control" title="Clear (Escape)">СБРОС</button>
+        <button type="button" data-action="sign" class="key control" title="Sign">±</button>
+        <button type="button" data-action="percent" class="key control" title="Percent">%</button>
+        <button type="button" data-op="/" class="key op" title="Divide">÷</button>
+
+        <button type="button" data-num="7" class="key">7</button>
+        <button type="button" data-num="8" class="key">8</button>
+        <button type="button" data-num="9" class="key">9</button>
+        <button type="button" data-op="*" class="key op" title="Multiply">×</button>
+
+        <button type="button" data-num="4" class="key">4</button>
+        <button type="button" data-num="5" class="key">5</button>
+        <button type="button" data-num="6" class="key">6</button>
+        <button type="button" data-op="-" class="key op" title="Subtract">−</button>
+
+        <button type="button" data-num="1" class="key">1</button>
+        <button type="button" data-num="2" class="key">2</button>
+        <button type="button" data-num="3" class="key">3</button>
+        <button type="button" data-op="+" class="key op" title="Add">+</button>
+
+        <button type="button" data-num="0" class="key zero">0</button>
+        <button type="button" data-action="decimal" class="key">.</button>
+        <button type="button" data-action="equals" class="key equals" title="Equals (Enter)">ИТОГ</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="footer__grain">☭</span>
+      <span>Glory to correct figures.</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
